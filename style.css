@@ -1,0 +1,18 @@
+#center{
+    justify-content: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    color: white;
+    text-shadow: 1px 1px 6px snow;
+    font-size: 1.5em;
+    transition: 1.5s;
+}
+
+
+body{
+    transition: 1.5s;
+
+    overflow: hidden;
+    background-color: black;
+}
